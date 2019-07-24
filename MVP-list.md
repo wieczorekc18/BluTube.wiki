@@ -1,1 +1,1 @@
-Blutube is a clone of Youtube
+BluTube is a clone of YouTube
