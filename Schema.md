@@ -42,14 +42,14 @@ notes
 
 ## Tags
 
-| Column name 	| Data type    	| Can be Null? 	| Indexed? 	| Primary key? 	|
-|-------------	|--------------	|--------------	|----------	|--------------	|
-| id          	| integer      	| false        	| false    	| true         	|
-| video_id    	| integer      	| false        	| true     	| false        	|
-| tags        	| string array 	| true         	| true     	| false        	|
+| Column name 	| Data type    	   | Can be Null? 	| Indexed? 	| Primary key? 	|
+|-------------	|--------------	   |--------------	|----------	|--------------	|
+| id          	| integer      	   | false        	| false    	| true         	|
+| video_id    	| integer      	   | false        	| true     	| false        	|
+| tags        	| array of strings | true         	| true     	| false        	|
 
 notes
-* tags are keywords that categorize a video
+* tags are keywords that categorize a video there are a limited amount of them that an uploader can assign to a video
 * video_id is a foreign key pointing to the videos table
 
 ## Comments
