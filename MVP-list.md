@@ -1,4 +1,4 @@
-BluTube is a clone of the web application YouTube. YouTube is a video streaming website with many features such as, unique users, video likes and dislikes, comments, and much more.
+BluTube is a clone of the web application YouTube. YouTube is a video streaming website with many features such as unique users, video likes and dislikes, comments, and much more.
 ## 1. Hosting on Heroku by (8/6/19)
 ## 2. User authentication with option for a demo user (8/7/19)
 * Users can login, logout, and sign up
