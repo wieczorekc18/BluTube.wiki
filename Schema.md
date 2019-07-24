@@ -49,7 +49,7 @@ notes
 | tags        	| array of strings | true         	| true     	| false        	|
 
 notes
-* tags are keywords that categorize a video there are a limited amount of them that an uploader can assign to a video
+* tags are keywords that categorize a video uploader's can choose a limited number of tags from a drop down menu when they are uploading or updating a video post
 * video_id is a foreign key pointing to the videos table
 
 ## Comments
