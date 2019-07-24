@@ -13,7 +13,7 @@ BluTube is a clone of the web application YouTube. YouTube is a video streaming 
 ## 5. Comments by (8/12/19)
 * users can comment on videos
 * users can reply to other user's comments on videos
-## 6. search functionality by (8/14/19)
+## 6. Search functionality by (8/14/19)
 * anyone can search for videos
 ## 7. Additional features and final touches by (8/15/19)
 ## 8. ReadMe and final final touches by (8/16/19)
