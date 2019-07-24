@@ -17,6 +17,7 @@
 | id          	| integer   	| false        	| false    	| true         	|
 | Uploader_id 	| integer   	| false        	| true     	| false        	|
 | Title       	| string    	| false        	| true     	| false        	|
+| Description   | text    	| true        	| false     	| false        	|
 | Length      	| time      	| false        	| false    	| false        	|
 | created_at  	| datetime  	| false        	| false    	| false        	|
 | updated_at  	| datetime  	| false        	| false    	| false        	|
@@ -37,6 +38,18 @@ notes
 
 notes
 * author_id is a foreign key pointing to the users table
+* video_id is a foreign key pointing to the videos table
+
+## Tags
+
+| Column name 	| Data type    	| Can be Null? 	| Indexed? 	| Primary key? 	|
+|-------------	|--------------	|--------------	|----------	|--------------	|
+| id          	| integer      	| false        	| false    	| true         	|
+| video_id    	| integer      	| false        	| true     	| false        	|
+| tags        	| string array 	| true         	| true     	| false        	|
+
+notes
+* tags are keywords that categorize a video
 * video_id is a foreign key pointing to the videos table
 
 ## Comments
