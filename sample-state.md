@@ -1,8 +1,9 @@
 # Sample State
 
+{
 
 {
-    entities: {
+entities: {
         users: {
             1: {
                 id: 1,
