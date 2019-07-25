@@ -6,16 +6,19 @@
                 id: 1,
                 username: "JohnDoe",
                 uploaded_videosIds: [1, 2]
+                liked_videosIds: [5, 6]
             },
             2: {
                 id: 2,
                 username: "JaneDoe",
                 uploaded_videosIds: [3]  
+                liked_videosIds: [1, 6]
             }
             3: {
                 id: 3,
                 username: "JamesDoe",
                 uploaded_videosIds: [4, 5, 6, 7]
+                liked_videosIds: [1, 3]
             },
             
         }
