@@ -16,6 +16,7 @@
 |-------------	|-----------	|--------------	|----------	|--------------	|
 | id          	| integer   	| false        	| false    	| true         	|
 | Uploader_id 	| integer   	| false        	| true     	| false        	|
+| video_tag_id  | integer      	| true        	| true     	| false        	|
 | Title       	| string    	| false        	| true     	| false        	|
 | Description   | text    	| true        	| false     	| false        	|
 | Length      	| time      	| false        	| false    	| false        	|
@@ -31,26 +32,41 @@ notes
 |-------------	|-----------	|--------------	|----------	|--------------	|
 | id          	| integer   	| false        	| false    	| true         	|
 | author_id   	| integer   	| false        	| true     	| false        	|
-| video_id    	| integer   	| false        	| true     	| false        	|
+| likable       | references   	| false        	| true     	| false        	|
 | liked?      	| boolean   	| false        	| false    	| false        	|
 | created_at  	| datetime  	| false        	| false    	| false        	|
 | updated_at  	| datetime  	| false        	| false    	| false        	|
 
 notes
 * author_id is a foreign key pointing to the users table
-* video_id is a foreign key pointing to the videos table
+* likable is a reference allowing for a polymorphic association to both videos and comments
+* likable must be declared in the migration as polymorphic: true
 
-## Tags
+## VideoTags
 
 | Column name 	| Data type    	   | Can be Null? 	| Indexed? 	| Primary key? 	|
 |-------------	|--------------	   |--------------	|----------	|--------------	|
 | id          	| integer      	   | false        	| false    	| true         	|
 | video_id    	| integer      	   | false        	| true     	| false        	|
-| tags        	| array of strings | true         	| true     	| false        	|
+| tag_id        | array of strings | false         	| true     	| false        	|
+| created_at  	| datetime  	   | false        	| false    	| false        	|
+| updated_at  	| datetime  	   | false        	| false    	| false        	|
 
 notes
-* tags are keywords that categorize a video uploader's can choose a limited number of tags from a drop down menu when they are uploading or updating a video post
-* video_id is a foreign key pointing to the videos table
+* this is a join table allowing for many tags or keywords to be associated with many videos
+
+Tags
+
+| Column name 	| Data type    	   | Can be Null? 	| Indexed? 	| Primary key? 	|
+|-------------	|--------------	   |--------------	|----------	|--------------	|
+| id          	| integer      	   | false        	| false    	| true         	|
+| video_tag_id  | integer      	   | false        	| true     	| false        	|
+| created_at  	| datetime  	   | false        	| false    	| false        	|
+| updated_at  	| datetime  	   | false        	| false    	| false        	|
+
+* tags are keywords that categorize a video.
+* Users can choose a limited number of tags from a drop down menu when they are uploading or updating a video post
+* video_tag_id is a foreign key pointing to the video_tags table
 
 ## Comments
 | Column name       	| Data type 	| Can be Null? 	| Indexed? 	| Primary key? 	|
