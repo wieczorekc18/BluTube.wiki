@@ -5,7 +5,7 @@
             1: {
                 id: 1,
                 username: "JohnDoe",
-                uploaded_videosIds: [1, 2]     
+                uploaded_videosIds: [1, 2]
             },
             2: {
                 id: 2,
@@ -68,23 +68,6 @@
                 title: "WAHOO",
                 description: "Catching Wahoo in the carribean",
                 length: 13:25
-            }
-        }
-        likes: {
-            1: {
-                id: 1,
-                video_id: 7,
-                liked?: true
-            }
-            2: {
-                id: 2,
-                video_id: 7,
-                liked?: false
-            }
-            3: {
-                id: 3,
-                video_id: 6,
-                liked?: true
             }
         }
         comments: {
