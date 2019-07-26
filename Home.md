@@ -3,3 +3,4 @@ Welcome to the BluTube wiki!
 * [MVP list](https://github.com/wieczorekc18/BluTube/wiki/MVP-list)
 * [Schema](https://github.com/wieczorekc18/BluTube/wiki/schema)
 * [Sample State](https://github.com/wieczorekc18/BluTube/wiki/sample-state)
+* [Back-End Routes](https://github.com/wieczorekc18/BluTube/wiki/Back-End-Routes)
