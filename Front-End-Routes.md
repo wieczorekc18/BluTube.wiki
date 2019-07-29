@@ -25,3 +25,5 @@ These are routes defined in the App component
    * edit comment
 * /comments/new
    * post new comment
+* /results-(hash)
+   * search results
