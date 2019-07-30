@@ -1,6 +1,10 @@
 Organization of Components
 
 * Root
+  * /login
+     * login page (Session form)
+  * /sign up
+     * sign up page (Session Form)
   * App
     * nav-bar
     * main-component
@@ -9,10 +13,6 @@ These are routes defined in the App component
 
 * /
    * videos-index
-* /login
-   * login page (Session form)
-* /sign up
-   * sign up page (Session Form)
 * /videos/videoId
    * Video Show page
 * /videos/new
