@@ -88,4 +88,7 @@
             }
         }
 
-    }
+    },
+    UI: {},
+    Errors: ['Invalid Email']
+    Session: {currentUser: 1}
