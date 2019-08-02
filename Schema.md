@@ -19,13 +19,16 @@
 | video_tag_id  | integer      	| true        	| true     	| false        	|
 | Title       	| string    	| false        	| true     	| false        	|
 | Description   | text    	| true        	| false     	| false        	|
-| Length      	| time      	| false        	| false    	| false        	|
+| Length      	| time      	| true        	| false    	| false        	|
+| Thumb_URL     | string      	| true        	| false    	| false        	|
+| Views      	| integer      	| true        	| false    	| false        	|
 | created_at  	| datetime  	| false        	| false    	| false        	|
 | updated_at  	| datetime  	| false        	| false    	| false        	|
 
 
 notes
 * uploader_id is a foreign key that references the users table
+* views defaults to 0
 
 ## Likes
 | Column name 	| Data type 	| Can be Null? 	| Indexed? 	| Primary key? 	|
