@@ -35,7 +35,8 @@ notes
 |-------------	|-----------	|--------------	|----------	|--------------	|
 | id          	| integer   	| false        	| false    	| true         	|
 | author_id   	| integer   	| false        	| true     	| false        	|
-| likable       | references   	| false        	| true     	| false        	|
+| likable_id    | integer   	| false        	| true     	| false        	|
+| likable_type  | string   	| false        	| true     	| false        	|
 | liked?      	| boolean   	| false        	| false    	| false        	|
 | created_at  	| datetime  	| false        	| false    	| false        	|
 | updated_at  	| datetime  	| false        	| false    	| false        	|
